@@ -7,5 +7,10 @@
   ],
   "dependencyDashboardTitle": "Renovate Dashboard",
   "branchPrefix": "renovate-",
-  "branchPrefixOld": "renovate/"
+  "branchPrefixOld": "renovate/",
+  "automerge": true,
+  "automergeType": "pr",
+  "platformAutomerge": true,
+  "automergeStrategy": "squash",
+  "ignoreTests": false
 }
